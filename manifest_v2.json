@@ -110,6 +110,10 @@
       "en": {
         "name": "SEGMENT34",
         "description": "## This update\n\n- Added **Xiaomi Smart Band 9**, also with the Amber and Tactical Red styles; long-press the face and switch under \"Styles\"\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## Notes\n\nIncludes moon phase, sunrise and sunset times, weather, battery and temperature. Although it's a port of an open-source face (based on ludw's Segment34 MkII, MIT), it took a lot more effort than expected; for example, layouts that didn't fit and the positioning were all optimized\n\n**To receive weather, wind direction and similar info, after connecting with AstroBox, ⚠️ reconnect to Mi Fitness (you have to remove the Bluetooth pairing each time). A bit of a hassle, sorry**\n\nMore animations and AOD effects on Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "SEGMENT34",
+        "description": "## 今回のアップデート\n\n- **Xiaomi Smart Band 9** に対応しました。こちらも琥珀とタクティカルレッドの2つのスタイルがあり、文字盤を長押しして「スタイル」で切り替えられます\n\n## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## 説明\n\n月相、日の出・日の入り時刻、天気、電池残量、気温に対応しています。オープンソースの移植版（ludw の Segment34 MkII をベース、MIT）ですが、想定外にかなりの手間がかかりました。たとえば合わない配置や位置合わせなどをすべて調整しています\n\n**天気や風向などの情報を受け取るには、AstroBox に接続した後、⚠️ もう一度 Mi Fitness に接続し直してください（毎回 Bluetooth のペアリングを削除する必要があります）。少し手間がかかって申し訳ありません**\n\nその他の動きや常時表示(AOD)の効果は小紅書（RedNote）の @叫我Brin就好 でご覧いただけます"
       }
     },
     "enableAstroBoxCreatorFeatures": true
