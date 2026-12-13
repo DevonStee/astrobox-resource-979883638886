@@ -106,6 +106,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "SEGMENT34",
+        "description": "## This update\n\n- Added **Xiaomi Smart Band 9**, also with the Amber and Tactical Red styles; long-press the face and switch under \"Styles\"\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## Notes\n\nIncludes moon phase, sunrise and sunset times, weather, battery and temperature. Although it's a port of an open-source face (based on ludw's Segment34 MkII, MIT), it took a lot more effort than expected; for example, layouts that didn't fit and the positioning were all optimized\n\n**To receive weather, wind direction and similar info, after connecting with AstroBox, ⚠️ reconnect to Mi Fitness (you have to remove the Bluetooth pairing each time). A bit of a hassle, sorry**\n\nMore animations and AOD effects on Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
